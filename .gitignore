@@ -1,0 +1,5 @@
+./virtual
+./BackEnd/Dockerfile
+./FrontEnd/Dockerfile
+.env
+compose.yaml
